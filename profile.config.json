@@ -1,0 +1,178 @@
+{
+  "username": "manuelacmartins00",
+  "always_dark": false,
+  "name": "Manuel Martins",
+  "roles": [
+    "Data Scientist",
+    "MSc Data Science",
+    "Chemist",
+    "BSc Chemistry"
+  ],
+  "contacts": {
+    "title": "Contacts",
+    "items": [
+      {
+        "label": "Email",
+        "url": "mailto:Manuel.acmartins00@gmail.com"
+      },
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/manuel-martins-517b5b253"
+      }
+    ]
+  },
+  "projects": {
+    "count": 6,
+    "caption": "projects"
+  },
+  "areas": {
+    "title": "4 areas",
+    "items": [
+      "Databases",
+      "Data analysis",
+      "Machine learning",
+      "Modelling"
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "text": "Data scientist with a background in chemistry: BSc in Chemistry at FCUL, MSc in Data Science at ISCTE-IUL. I build end-to-end data projects, from messy real-world datasets to models, APIs and apps people can actually use."
+  },
+  "stack": {
+    "title": "Stack",
+    "groups": [
+      {
+        "id": "languages",
+        "label": "Languages and data",
+        "items": [
+          "Python",
+          "R",
+          "SQL",
+          "MySQL",
+          "MongoDB"
+        ]
+      },
+      {
+        "id": "python",
+        "label": "Python libraries",
+        "items": [
+          "pandas",
+          "NumPy",
+          "scikit-learn",
+          "PyTorch",
+          "Transformers",
+          "spaCy",
+          "SHAP",
+          "FastAPI",
+          "ChromaDB",
+          "Folium"
+        ]
+      },
+      {
+        "id": "r",
+        "label": "R libraries",
+        "items": [
+          "tidyverse",
+          "ggplot2",
+          "caret",
+          "randomForest",
+          "rpart",
+          "pROC"
+        ]
+      },
+      {
+        "id": "tools",
+        "label": "Tools",
+        "items": [
+          "Git",
+          "Docker",
+          "RStudio"
+        ]
+      },
+      {
+        "id": "analysis",
+        "label": "Chemical analysis software",
+        "items": [
+          "ProteinPilot",
+          "Skyline",
+          "BioPharmaView",
+          "MestReNova"
+        ]
+      }
+    ]
+  },
+  "cards": {
+    "main": {
+      "title": "Main projects",
+      "text": "A selection of my best work.",
+      "note": "Pinned below"
+    },
+    "portfolio": {
+      "title": "Full portfolio",
+      "text": "Every project, grouped by topic, with links to the code.",
+      "button": "See all",
+      "url": "PORTFOLIO.md"
+    }
+  },
+  "notebook": {
+    "enabled": true,
+    "title": "Lab notebook",
+    "entries": [
+      {
+        "title": "Tourism Route System",
+        "tag": "MSc thesis · live demo",
+        "date": "11/2025 – present",
+        "objective": "Plan a trip around Portugal from a plain-language request.",
+        "method": "LLM preference extraction, RAG over points of interest, route optimisation with ACO, GA and PSO.",
+        "result": "An explained day-by-day itinerary on an interactive map, live on Hugging Face.",
+        "url": "https://manuelmartinsteseiscte-tourismroutesystemv1.hf.space/"
+      },
+      {
+        "title": "Portuguese Public Procurement",
+        "tag": "Data cleaning & analysis",
+        "date": "09/2026",
+        "objective": "Turn 14 years of public contracts into reliable, analysable data.",
+        "method": "Four-phase cleaning pipeline, entity resolution and 199 automated data-quality tests.",
+        "result": "2.08M contracts (€141.7B) analysed by sector and municipality.",
+        "url": "https://github.com/manuelacmartins00/portuguese-public-procurement-analysis"
+      },
+      {
+        "title": "IMDB Sentiment Analysis",
+        "tag": "NLP benchmark",
+        "date": "02/2026 – 06/2026",
+        "objective": "Compare sentiment methods on 50k movie reviews.",
+        "method": "Lexicons, TF-IDF with linear models, fine-tuned BERT and DistilBERT, GPT-4o.",
+        "result": "Fine-tuned BERT reached 93% accuracy, against about 70% for lexicons.",
+        "url": "https://github.com/manuelacmartins00/imdb-sentiment-analysis"
+      },
+      {
+        "title": "Payment Fraud Detection",
+        "tag": "Technical challenge",
+        "date": "02/2026",
+        "objective": "Find fraud that passes every standard security check.",
+        "method": "Exploratory analysis in R; DBSCAN, HDBSCAN, Isolation Forest and Random Forest + SMOTE in Python.",
+        "result": "Two card-testing rings holding 95% of confirmed frauds (116 of 122).",
+        "url": "https://github.com/manuelacmartins00/fraud-detection-challenge"
+      },
+      {
+        "title": "ATP Tennis Database",
+        "tag": "Databases",
+        "date": "09/2024 – 01/2025",
+        "objective": "Model one real dataset in two database paradigms.",
+        "method": "MySQL with views and analytical queries; MongoDB with aggregation pipelines.",
+        "result": "The same questions answered in both: win rates by surface, Grand Slams, left-handers.",
+        "url": "https://github.com/manuelacmartins00/atp-tennis-database"
+      },
+      {
+        "title": "Credit Risk Analysis",
+        "tag": "Classification in R",
+        "date": "09/2024 – 01/2025",
+        "objective": "Classify each client's credit score as Poor, Standard or Good.",
+        "method": "Statistical EDA, outlier treatment, association tests, class balancing and five classifiers.",
+        "result": "Classifiers compared on accuracy, F1 and multiclass AUC, with predictors chosen by statistical association.",
+        "url": "https://github.com/manuelacmartins00/credit-risk-analysis"
+      }
+    ],
+    "numbering": "descending"
+  }
+}
