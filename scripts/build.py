@@ -30,11 +30,9 @@ def banner(narrow=False):
     return (
         f'<div class="banner{" narrow" if narrow else ""}">'
         f'<div class="bk b1"><h2>{esc(cfg["name"])}</h2>{ul(cfg["roles"])}</div>'
-        f'<div class="bk b2"><h3>{esc(cfg["contacts"]["title"])}</h3>'
-        f'{ul(c["label"] for c in cfg["contacts"]["items"])}</div>'
-        f'<div class="bk b3"><strong>{cfg["projects"]["count"]}</strong>'
+        f'<div class="bk b2 count"><strong>{cfg["projects"]["count"]}</strong>'
         f'<span>{esc(cfg["projects"]["caption"])}</span></div>'
-        f'<div class="bk b4"><h3>{esc(cfg["areas"]["title"])}</h3>{ul(cfg["areas"]["items"])}</div>'
+        f'<div class="bk b3"><h3>{esc(cfg["areas"]["title"])}</h3>{ul(cfg["areas"]["items"])}</div>'
         "</div>"
     )
 
@@ -149,7 +147,6 @@ def readme():
     links = " ·\n".join(f'  <a href="{esc(c["url"], quote=True)}">{esc(c["label"])}</a>'
                         for c in cfg["contacts"]["items"])
     banner_alt = (f'{cfg["name"]}. {", ".join(cfg["roles"])}. '
-                  f'{cfg["contacts"]["title"]}: {", ".join(c["label"] for c in cfg["contacts"]["items"])}. '
                   f'{cfg["projects"]["count"]} {cfg["projects"]["caption"]}. '
                   f'{cfg["areas"]["title"]}: {", ".join(cfg["areas"]["items"])}.')
     stack = "\n\n".join(

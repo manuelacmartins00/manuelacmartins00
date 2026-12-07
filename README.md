@@ -2,7 +2,7 @@
   <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/banner-estreito-escuro.png">
   <source media="(max-width: 600px)" srcset="assets/banner-estreito-claro.png">
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-escuro.png">
-  <img src="assets/banner-claro.png" alt="Manuel Martins. Data Scientist, MSc Data Science, Chemist, BSc Chemistry. Contacts: Email, LinkedIn. 6 projects. 4 areas: Databases, Data analysis, Machine learning, Modelling." width="100%">
+  <img src="assets/banner-claro.png" alt="Manuel Martins. Data Scientist, MSc Data Science, Chemist, BSc Chemistry. 6 projects. 4 areas: Databases, Data analysis, Machine learning, Modelling." width="100%">
 </picture>
 
 <p>
