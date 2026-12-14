@@ -5,6 +5,7 @@ Usage (from the repository root):
 
 Requires: pip install playwright && python -m playwright install chromium
 """
+import hashlib
 import html
 import json
 import tempfile
@@ -118,6 +119,13 @@ def render():
         browser.close()
 
 
+def src(name, theme):
+    """Image path plus a short hash of its content, so browsers and GitHub never show an old copy."""
+    f = f"{name}-{SUFFIX[theme]}.png"
+    v = hashlib.md5((OUT / f).read_bytes()).hexdigest()[:8]
+    return f"assets/{f}?v={v}"
+
+
 def picture(name, alt, width=None, narrow=None):
     """<picture> that follows the visitor's theme (or always dark, if always_dark is on)."""
     w = f' width="{width}"' if width else ""
@@ -125,18 +133,18 @@ def picture(name, alt, width=None, narrow=None):
     if cfg.get("always_dark"):
         lines = ["<picture>"]
         if narrow:
-            lines.append(f'  <source media="(max-width: 600px)" srcset="assets/{narrow}-escuro.png">')
-        lines.append(f'  <img src="assets/{name}-escuro.png" alt="{alt}"{w}>')
+            lines.append(f'  <source media="(max-width: 600px)" srcset="{src(narrow, 'dark')}">')
+        lines.append(f'  <img src="{src(name, 'dark')}" alt="{alt}"{w}>')
         return "\n".join(lines + ["</picture>"])
     lines = ["<picture>"]
     if narrow:
         lines += [
-            f'  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/{narrow}-escuro.png">',
-            f'  <source media="(max-width: 600px)" srcset="assets/{narrow}-claro.png">',
+            f'  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="{src(narrow, 'dark')}">',
+            f'  <source media="(max-width: 600px)" srcset="{src(narrow, 'light')}">',
         ]
     lines += [
-        f'  <source media="(prefers-color-scheme: dark)" srcset="assets/{name}-escuro.png">',
-        f'  <img src="assets/{name}-claro.png" alt="{alt}"{w}>',
+        f'  <source media="(prefers-color-scheme: dark)" srcset="{src(name, 'dark')}">',
+        f'  <img src="{src(name, 'light')}" alt="{alt}"{w}>',
         "</picture>",
     ]
     return "\n".join(lines)
